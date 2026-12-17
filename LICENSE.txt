@@ -1,0 +1,18 @@
+Copyright (c) 2026 johnmoss09
+All rights reserved.
+
+Official release page:
+https://gamebanana.com/mods/757976
+
+License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Terms for this patcher package (patch_cricket26_16x10.py, .bat launchers, README.md, SHA256SUMS.txt, and custom showcase graphics):
+- Attribution: Credit "johnmoss09" and link back to https://gamebanana.com/mods/757976.
+- NonCommercial: Do not sell, paywall, or monetize this package.
+- NoDerivatives / No Mirrors: Do not modify, rebrand, remove copyright/credit notices, reupload, duplicate, mirror, or redistribute this package without written permission from johnmoss09.
+
+Authenticity:
+Compare file hashes against SHA256SUMS.txt and the official SHA-256 listed at https://gamebanana.com/mods/757976.
+
+Note: This release contains ZERO copyrighted Cricket 26 game files and patches the user's own legally installed copy locally. Cricket 26 and its assets belong to their respective owners.
